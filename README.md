@@ -109,9 +109,9 @@ A Python simulator with a price-time priority matching engine and reproducible o
 
 ### Languages & Web
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,html,css&amp;theme=dark" width="240" alt="Python, TypeScript, JavaScript, HTML, and CSS">
+<img src="https://skillicons.dev/icons?i=python,cpp,ts,js,html,css&amp;theme=dark" width="288" alt="Python, C++, TypeScript, JavaScript, HTML, and CSS">
 
-`Python` · `TypeScript` · `JavaScript` · `HTML/CSS`
+`Python` · `C++` · `TypeScript` · `JavaScript` · `HTML/CSS`
 
 ### Frameworks & Data
 
