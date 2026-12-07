@@ -30,6 +30,7 @@ I’m a computer science student at **Grambling State University**. My projects 
 ## ✨ Selected Highlights
 
 - Built [RePark](https://github.com/Space-Paragon1/RePark) to relay blocked-vehicle reports to registered drivers via anonymous alerts.
+- Built [AutoMCP](https://github.com/Space-Paragon1/AutoMCP) to turn recorded browser workflows into MCP integrations with a review step before code generation.
 - Added time-zone-aware focus stats and cross-device timer sync to [Cognitive Inference Engine](https://github.com/Space-Paragon1/Cognitive-Inference-Engine).
 - Deployed the [Baseball Analytics Dashboard](https://github.com/Space-Paragon1/Baseball-Analytics-Dashboard-BAD-) with MLB box-score imports, live game scoring, and batting and pitching leaderboards.
 - Released [Event-Driven Trading System](https://github.com/Space-Paragon1/Event-Driven-Trading-System) 1.0, a Python engine for reproducible backtests and paper trading.
@@ -40,6 +41,7 @@ I’m a computer science student at **Grambling State University**. My projects 
 | :--- | :--- |
 | [Cognitive Inference Engine](https://github.com/Space-Paragon1/Cognitive-Inference-Engine) | Helping people spot patterns in their focus and manage interruptions across devices. |
 | [RePark](https://github.com/Space-Paragon1/RePark) | Improving the mobile reporting experience and the alerts drivers receive. |
+| [AutoMCP](https://github.com/Space-Paragon1/AutoMCP) | Refining how developers review and edit tool definitions generated from browser workflows. |
 | [Market Microstructure Simulator](https://github.com/Space-Paragon1/Market-Microstructure-Simulator) | Testing how order flow, latency, and market-making strategies affect execution quality. |
 | [Hallucination Guard](https://github.com/Space-Paragon1/AI-Hallucination-Detection-in-Educational-Models) | Exploring symbolic checks and risk scoring for AI-generated algebra and calculus answers. |
 
@@ -77,6 +79,12 @@ I’m a computer science student at **Grambling State University**. My projects 
 A web and Android app for reporting vehicles that block access. RePark routes a report to the registered driver without sharing personal contact details. Drivers can reply when they’re moving or have cleared the obstruction.
 
 [View RePark source code](https://github.com/Space-Paragon1/RePark)
+
+### AutoMCP
+
+A Python toolkit that turns recorded browser workflows into Model Context Protocol (MCP) tools. Developers review and edit the proposed tool definitions, then serve the approved tools through FastMCP.
+
+[View AutoMCP source code](https://github.com/Space-Paragon1/AutoMCP)
 
 ### Cognitive Inference Engine
 
