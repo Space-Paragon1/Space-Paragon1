@@ -20,7 +20,10 @@
 ```python
 alex = {
     "education": "Computer Science at Grambling State University",
-    "interests": ["Applied AI", "Software systems", "Quantitative research"],
+    "interests": [
+        "Applied AI", "Systems engineering", "Developer tools",
+        "Quantitative finance", "Data visualization", "Human-centered computing",
+    ],
     "building": ["Cognitive Inference Engine", "RePark", "Market simulators"],
 }
 ```
@@ -100,10 +103,13 @@ A Python simulator with a price-time priority matching engine and reproducible o
 
 ## 🧠 Research & Engineering Interests
 
-- **Adaptive learning** and ways to evaluate whether a tutor’s answers, hints, and exercises help.
-- **Local AI and retrieval** for tools that can run on everyday hardware.
-- **Human-centered computing**, including how to use attention and workload signals responsibly.
-- **Simulation and uncertainty**, from probability engines to academic planning.
+- **Applied AI and model evaluation** for local language models, retrieval, and verifying generated answers.
+- **Systems and infrastructure** with a focus on GPU scheduling, resource sharing, and performance tradeoffs.
+- **Developer tools** for building MCP integrations and automating repetitive workflows.
+- **Quantitative finance** through market microstructure, limit order books, and reproducible backtesting.
+- **Data analytics and visualization** for exploring sports statistics and comparing simulation results.
+- **Privacy-minded product engineering** for web and mobile tools that limit what personal information people share.
+- **Human-centered computing** for modeling attention and workload and designing tools that adapt to how people work and learn.
 
 ## 🧰 Technical Toolkit
 
