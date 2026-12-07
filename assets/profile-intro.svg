@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="44" viewBox="0 0 420 44" role="img" aria-labelledby="title">
-  <title id="title">Building AI for education</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="44" viewBox="0 0 520 44" role="img" aria-labelledby="title">
+  <title id="title">Applied AI · Systems · Quant Research</title>
   <style>
     .fill { fill: #6746CB; }
     @media (prefers-color-scheme: dark) { .fill { fill: #B9A4FF; } }
     @media (prefers-reduced-motion: no-preference) {
-      .reveal { animation: reveal 1.7s steps(25, end) both; }
-      @keyframes reveal { from { width: 0; } to { width: 420px; } }
+      .reveal { animation: reveal 1.7s steps(37, end) both; }
+      @keyframes reveal { from { width: 0; } to { width: 520px; } }
     }
   </style>
   <defs>
     <clipPath id="line">
-      <rect class="reveal" width="420" height="44"/>
+      <rect class="reveal" width="520" height="44"/>
     </clipPath>
   </defs>
-  <text x="210" y="29" text-anchor="middle" class="fill" clip-path="url(#line)" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="21" font-weight="700">Building AI for education</text>
+  <text x="260" y="29" text-anchor="middle" class="fill" clip-path="url(#line)" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="21" font-weight="700">Applied AI · Systems · Quant Research</text>
 </svg>

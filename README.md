@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/profile-intro.svg" width="420" alt="Building AI for education">
+  <img src="assets/profile-intro.svg" width="520" alt="Applied AI · Systems · Quant Research">
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
   <a href="https://github.com/Space-Paragon1?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-5031A5?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore my repositories"></a>
 </p>
 
-<p align="center"><strong>Exploring how AI can make learning more accessible and responsive to individual students.</strong></p>
+<p align="center"><strong>I build software for everyday problems and run simulations to study how systems behave.</strong></p>
 
 ---
 
@@ -20,31 +20,32 @@
 ```python
 alex = {
     "education": "Computer Science at Grambling State University",
-    "interests": ["Applied AI", "Human-centered computing", "Education"],
-    "building": ["Offline AI tutors", "Adaptive learning tools", "Simulators"],
+    "interests": ["Applied AI", "Software systems", "Quantitative research"],
+    "building": ["Cognitive Inference Engine", "RePark", "Market simulators"],
 }
 ```
 
-I’m a computer science student at **Grambling State University** interested in AI research and technology for social impact. My projects explore how software can help students practice difficult concepts, get support offline, and compare the tradeoffs in an academic plan.
+I’m a computer science student at **Grambling State University**. My projects range from privacy-minded apps and analytics dashboards to models of cognitive load, academic planning, and market behavior.
 
 ## ✨ Selected Highlights
 
-- Built [Hallucination Guard](https://github.com/Space-Paragon1/AI-Hallucination-Detection-in-Educational-Models), which checks algebra and calculus answers from AI tutoring models with symbolic math and a risk classifier.
-- Built an [offline STEM tutor](https://github.com/Space-Paragon1/Offline-STEM-Tutor) that runs a local language model and cites source material.
-- Created an [adaptive CS tutor](https://github.com/Space-Paragon1/Adaptive-learning-via-CLE) that adjusts problem difficulty based on estimated cognitive load.
-- Developed a [probability puzzle engine](https://github.com/Space-Paragon1/Probability-puzzle-Engine) that compares exact solutions with Monte Carlo estimates and explains the result.
+- Built [RePark](https://github.com/Space-Paragon1/RePark) to relay blocked-vehicle reports to registered drivers via anonymous alerts.
+- Added time-zone-aware focus stats and cross-device timer sync to [Cognitive Inference Engine](https://github.com/Space-Paragon1/Cognitive-Inference-Engine).
+- Deployed the [Baseball Analytics Dashboard](https://github.com/Space-Paragon1/Baseball-Analytics-Dashboard-BAD-) with MLB box-score imports, live game scoring, and batting and pitching leaderboards.
+- Released [Event-Driven Trading System](https://github.com/Space-Paragon1/Event-Driven-Trading-System) 1.0, a Python engine for reproducible backtests and paper trading.
 
 ## 🔭 What I’m Working On
 
-| Project | What it explores |
+| Project | Focus |
 | :--- | :--- |
-| [Hallucination Guard](https://github.com/Space-Paragon1/AI-Hallucination-Detection-in-Educational-Models) | Verifying AI-generated math answers before students see them. |
-| [Adaptive Learning via Cognitive Load Estimation](https://github.com/Space-Paragon1/Adaptive-learning-via-CLE) | Using browser-side signals to estimate cognitive load and adapt programming exercises. |
-| [RePark](https://github.com/Space-Paragon1/RePark) | Relaying blocked-access alerts to drivers without exposing personal contact details. |
+| [Cognitive Inference Engine](https://github.com/Space-Paragon1/Cognitive-Inference-Engine) | Helping people spot patterns in their focus and manage interruptions across devices. |
+| [RePark](https://github.com/Space-Paragon1/RePark) | Improving the mobile reporting experience and the alerts drivers receive. |
+| [Market Microstructure Simulator](https://github.com/Space-Paragon1/Market-Microstructure-Simulator) | Testing how order flow, latency, and market-making strategies affect execution quality. |
+| [Hallucination Guard](https://github.com/Space-Paragon1/AI-Hallucination-Detection-in-Educational-Models) | Exploring symbolic checks and risk scoring for AI-generated algebra and calculus answers. |
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 <h3 align="center">Academic Digital Twin Simulator</h3>
 
@@ -70,6 +71,24 @@ I’m a computer science student at **Grambling State University** interested in
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,fastapi,nextjs,ts&amp;theme=dark" width="208" alt="Python, FastAPI, Next.js, and TypeScript">
 </p>
+
+### RePark
+
+A web and Android app for reporting vehicles that block access. RePark routes a report to the registered driver without sharing personal contact details. Drivers can reply when they’re moving or have cleared the obstruction.
+
+[View RePark source code](https://github.com/Space-Paragon1/RePark)
+
+### Cognitive Inference Engine
+
+A local-first system that estimates cognitive load from browser, editor, and desktop activity. It uses those estimates to decide when to surface interruptions and records focus patterns in a dashboard.
+
+[View Cognitive Inference Engine source code](https://github.com/Space-Paragon1/Cognitive-Inference-Engine)
+
+### Market Microstructure Simulator
+
+A Python simulator with a price-time priority matching engine and reproducible order flow. It lets you compare how market-making strategies, latency, and liquidity affect slippage and execution quality.
+
+[View Market Microstructure Simulator source code](https://github.com/Space-Paragon1/Market-Microstructure-Simulator) · [Try the Market Maker Playground](https://space-paragon1.github.io/Market-Microstructure-Simulator/playground/)
 
 ## 🧠 Research & Engineering Interests
 
