@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="75" viewBox="0 0 1200 75">
+  <defs>
+    <linearGradient id="gradient">
+      <stop stop-color="#126886"/>
+      <stop offset=".46" stop-color="#38458E"/>
+      <stop offset="1" stop-color="#52349B"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#gradient)" opacity=".6" d="M0 3c216 33 399 27 600 12 206-16 401-21 600 1v59H0Z"/>
+  <path fill="url(#gradient)" d="M0 18c216 30 399 25 600 9 206-17 401-22 600 0v48H0Z"/>
+</svg>
