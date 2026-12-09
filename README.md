@@ -37,6 +37,7 @@ I’m a computer science student at **Grambling State University**. My projects 
 - Added time-zone-aware focus stats and cross-device timer sync to [Cognitive Inference Engine](https://github.com/Space-Paragon1/Cognitive-Inference-Engine).
 - Deployed the [Baseball Analytics Dashboard](https://github.com/Space-Paragon1/Baseball-Analytics-Dashboard-BAD-) with MLB box-score imports, live game scoring, and batting and pitching leaderboards.
 - Released [Event-Driven Trading System](https://github.com/Space-Paragon1/Event-Driven-Trading-System) 1.0, a Python engine for reproducible backtests and paper trading.
+- Built [Academic Digital Twin Simulator](https://github.com/Space-Paragon1/Academic-digital-twin-simulator) to compare course schedules and estimate how they might affect GPA, cognitive load, and burnout risk.
 
 ## 🔭 What I’m Working On
 
@@ -47,6 +48,16 @@ I’m a computer science student at **Grambling State University**. My projects 
 | [AutoMCP](https://github.com/Space-Paragon1/AutoMCP) | Refining how developers review and edit tool definitions generated from browser workflows. |
 | [Market Microstructure Simulator](https://github.com/Space-Paragon1/Market-Microstructure-Simulator) | Testing how order flow, latency, and market-making strategies affect execution quality. |
 | [Hallucination Guard](https://github.com/Space-Paragon1/AI-Hallucination-Detection-in-Educational-Models) | Exploring symbolic checks and risk scoring for AI-generated algebra and calculus answers. |
+| [Event-Driven Trading System](https://github.com/Space-Paragon1/Event-Driven-Trading-System) | Backtesting strategies and running them through the same event pipeline for paper trading. |
+| [Statistical Arbitrage Pipeline](https://github.com/Space-Paragon1/Statistical-Arbitrage-pipeline) | Evaluating pairs trading and PCA residual strategies out of sample, with transaction costs. |
+| [Low-Latency Limit Order Book](https://github.com/Space-Paragon1/Low-Latency-Limit-Order-Book) | Benchmarking C++ order matching and market data delivery. |
+| [GPU-as-a-Service Simulator](https://github.com/Space-Paragon1/GPU-as-a-service-DGaaS-simulator) | Comparing GPU scheduling policies on utilization, tenant fairness, and service-level targets. |
+| [Probability Puzzle Engine](https://github.com/Space-Paragon1/Probability-puzzle-Engine) | Comparing exact and Monte Carlo solutions to discrete probability puzzles. |
+| [Market Data Simulator + Strategy Sandbox](https://github.com/Space-Paragon1/Market-Data-Simulator-Strategy-Sandbox) | Running repeatable strategy experiments against synthetic market data. |
+| [Adaptive Learning via Cognitive Load Estimation](https://github.com/Space-Paragon1/Adaptive-learning-via-CLE) | Using estimated cognitive load to adjust the difficulty of programming exercises. |
+| [Explainable AI for Educational Decision-Making](https://github.com/Space-Paragon1/Explainable-AI-XAI-for-education-decisions) | Testing model explanations and auditing performance across student groups. |
+| [Baseball Analytics Dashboard](https://github.com/Space-Paragon1/Baseball-Analytics-Dashboard-BAD-) | Bringing MLB box scores and live game scoring into player and team analytics. |
+| [Academic Digital Twin Simulator](https://github.com/Space-Paragon1/Academic-digital-twin-simulator) | Comparing how course loads and schedules affect projected GPA, cognitive load, and burnout risk. |
 
 ---
 
@@ -100,6 +111,46 @@ A local-first system that estimates cognitive load from browser, editor, and des
 A Python simulator with a price-time priority matching engine and reproducible order flow. It lets you compare how market-making strategies, latency, and liquidity affect slippage and execution quality.
 
 [View Market Microstructure Simulator source code](https://github.com/Space-Paragon1/Market-Microstructure-Simulator) · [Try the Market Maker Playground](https://space-paragon1.github.io/Market-Microstructure-Simulator/playground/)
+
+### [Event-Driven Trading System](https://github.com/Space-Paragon1/Event-Driven-Trading-System)
+
+A Python engine that connects market data, strategy signals, risk checks, and order fills through a single event bus. The same strategy code runs in backtests and paper trading.
+
+### [Statistical Arbitrage Pipeline](https://github.com/Space-Paragon1/Statistical-Arbitrage-pipeline)
+
+A research pipeline that tests pairs trades and principal-component signals on unseen data to measure how transaction costs affect performance.
+
+### [Low-Latency Limit Order Book](https://github.com/Space-Paragon1/Low-Latency-Limit-Order-Book)
+
+A C++17 price-time matching engine with a binary order gateway, UDP market data, and a live dashboard.
+
+### [GPU-as-a-Service Simulator](https://github.com/Space-Paragon1/GPU-as-a-service-DGaaS-simulator)
+
+A discrete-event simulator for testing how GPU cluster schedulers balance resource utilization, fairness across tenants, and service-level targets.
+
+### [Probability Puzzle Engine](https://github.com/Space-Paragon1/Probability-puzzle-Engine)
+
+An interactive solver and generator for coin and dice puzzles. It computes exact probabilities or Monte Carlo estimates and explains how it reached each result.
+
+### [Market Data Simulator + Strategy Sandbox](https://github.com/Space-Paragon1/Market-Data-Simulator-Strategy-Sandbox)
+
+A C++17 sandbox that combines synthetic quote generation, pluggable strategies, simulated fills, and risk checks for reproducible experiments.
+
+### [Adaptive Learning via Cognitive Load Estimation](https://github.com/Space-Paragon1/Adaptive-learning-via-CLE)
+
+A web-based computer science tutor that estimates cognitive load from interaction signals and adapts the difficulty of the next exercise.
+
+### [Hallucination Guard for Educational Math Models](https://github.com/Space-Paragon1/AI-Hallucination-Detection-in-Educational-Models)
+
+A verification layer that uses symbolic math and a risk classifier to flag unreliable algebra and calculus answers from AI tutors.
+
+### [Explainable AI for Educational Decision-Making](https://github.com/Space-Paragon1/Explainable-AI-XAI-for-education-decisions)
+
+An explainable AI pipeline that uses SHAP and LIME to show which factors drive student performance predictions and audits model performance across groups.
+
+### [Baseball Analytics Dashboard](https://github.com/Space-Paragon1/Baseball-Analytics-Dashboard-BAD-)
+
+A full-stack baseball app that imports MLB box scores, supports live scoring, and turns game data into leaderboards, standings, and player comparisons.
 
 ## 🧠 Research & Engineering Interests
 
